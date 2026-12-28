@@ -1,6 +1,6 @@
 # Track B — Day 6 Worksheet — Bank Management System project
 
-**Name:** ______________________________  **GitHub handle:** ______________________________
+**Name:** Kavya Srivastava  **GitHub handle:** https://github.com/kavyasrivastava769-bot
 **Track:** Track B (Advanced Python)  **Day:** 6  **Date:** Saturday 17 Oct 2026
 
 > Fill in the gaps. Run every program and paste the **real** output.
@@ -13,7 +13,7 @@ Before coding, list the classes and the methods each needs for a Bank Management
 deposit, withdraw, view balance, menu).
 
 | Class | Attributes | Methods |
-|---|---|---|
+||---|---|
 | | | |
 | | | |
 

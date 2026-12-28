@@ -1,6 +1,6 @@
 # Track B — Day 7 Worksheet — Practice: consolidate advanced Python
 
-**Name:** ______________________________  **GitHub handle:** ______________________________
+**Name:** Kavya Srivastava  **GitHub handle:** https://github.com/kavyasrivastava769-bot
 **Track:** Track B (Advanced Python)  **Day:** 7  **Date:** Sunday 18 Oct 2026
 
 > Fill in the gaps. This is the consolidation day — it uses everything from Day 1 to Day 6.

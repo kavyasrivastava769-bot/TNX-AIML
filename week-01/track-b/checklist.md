@@ -59,9 +59,9 @@ concepts**, ending with the Bank Management System project.
 
 **Watch:** [9:45:00 – 10:05:09](https://youtu.be/_aWbUudZ5Yo?t=33512)
 
-- [ ] **Iterables and iterators** — the `iter()` / `next()` protocol. Why it matters: the foundation of `for` loops and of lazy data processing.
-- [ ] **Generators with `yield`** — producing values one at a time. Why it matters: lets you process large data without loading it all into memory.
-- [ ] **Decorators and modules** — wrapping functions and splitting code into files with `import`. Why it matters: how real Python projects are organised.
+- [x] **Iterables and iterators** — the `iter()` / `next()` protocol. Why it matters: the foundation of `for` loops and of lazy data processing.
+- [x] **Generators with `yield`** — producing values one at a time. Why it matters: lets you process large data without loading it all into memory.
+- [x] **Decorators and modules** — wrapping functions and splitting code into files with `import`. Why it matters: how real Python projects are organised.
 - **Deliverable:** `stream.py` with a generator that yields numbers from a file one line at a time, plus a small decorator that prints how long a function takes.
 - **Worksheet:** [Day 5](worksheet/day-5.md)
 
@@ -69,8 +69,8 @@ concepts**, ending with the Bank Management System project.
 
 **Watch:** [10:05:09 – 11:34:50](https://youtu.be/_aWbUudZ5Yo?t=36309)
 
-- [ ] **Follow the Bank Management System project** — `10:05:09` · classes, methods, and a menu loop. Why it matters: your first complete object-oriented program.
-- [ ] **Design your classes before coding** — list the classes and their methods on paper first. Why it matters: design before code is the habit that keeps projects from collapsing.
+- [x] **Follow the Bank Management System project** — `10:05:09` · classes, methods, and a menu loop. Why it matters: your first complete object-oriented program.
+- [] **Design your classes before coding** — list the classes and their methods on paper first. Why it matters: design before code is the habit that keeps projects from collapsing.
 - [ ] **Add your own feature** — deposit/withdraw validation, or a transaction history list. Why it matters: extending the example is how you prove you understood it.
 - **Deliverable:** `bank.py` that runs a menu with create-account, deposit, withdraw, and view-balance.
 - **Worksheet:** [Day 6](worksheet/day-6.md)
